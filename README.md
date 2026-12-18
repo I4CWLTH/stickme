@@ -1,3 +1,3 @@
-# Stickme
+# BidHunt
 
-AI-powered stick-figure movie generator.
+Contractor opportunity discovery platform. Live procurement feeds are not yet connected.
